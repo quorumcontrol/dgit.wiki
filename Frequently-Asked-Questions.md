@@ -1,6 +1,6 @@
 dgit FAQ
 
-* Q: Isn't git already decentralized / distributed?
+* **Q: Isn't git already decentralized / distributed?**
     * A: Yes it is! But not all decentralization is created equal. You've likely heard the saying that the cloud is just other people's computers? Well, it's even worse than that typically. It's one company's computers (e.g. AWS, GitHub, Dropbox, etc.). dgit's backend systems are or soon will be truly running (securely) on other people's computers and optionally on yours too. It's decentralized like Bitcoin (but more efficiently and not trying to replace global finance).
 * Q: You say dgit creates "decentralized git remotes." What does that mean exactly?
     * A: While git was designed from day one to use any number of remotes and treats them all equally (i.e. "origin" is just a convention; it's not a special remote), 99% of the time git users are pushing and pulling from the same one or two remotes. Often this is a GitHub "origin" and maybe another GitHub "fork" or similar. But even in the case of multiple remotes, those that use the https, ssh, or git protocols refer to remotes as specific systems owned by specific individuals or companies. Not dgit. A dgit remote points instead to one or more collective networks for decentralized trust and storage. You can (or soon will be able to) join those networks and help facilitate the backend infrastructure dgit relies on. Or you could run your own private network if you preferred.
