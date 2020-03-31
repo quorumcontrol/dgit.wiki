@@ -1,0 +1,1 @@
+If you have any problems please [hop into our developer chat](https://gitter.im/quorumcontrol-dgit/community) and ask for assistance.  We will be glad to help.
