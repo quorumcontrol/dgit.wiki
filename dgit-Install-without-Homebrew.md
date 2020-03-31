@@ -13,3 +13,5 @@ tar -xf dgit-macOS-x86_64.tar.gz
 mv dgit $SOMEWHERE_IN_YOUR_PATH
 mv git-remote-dgit $SOMEWHERE_IN_YOUR_PATH
 ```
+
+If you have any problems please hop into our gitter channel and ask for assistance.  We will be glad to help.
