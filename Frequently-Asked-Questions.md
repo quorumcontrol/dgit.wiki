@@ -1,4 +1,3 @@
-dgit FAQ
 
 * **Q: Isn't git already decentralized / distributed?**
     * A: Yes it is! But not all decentralization is created equal. You've likely heard the saying that the cloud is just other people's computers? Well, it's even worse than that typically. It's one company's computers (e.g. AWS, GitHub, Dropbox, etc.). dgit's backend systems are or soon will be truly running (securely) on other people's computers and optionally on yours too. It's decentralized like Bitcoin (but more efficiently and not trying to replace global finance).
