@@ -2,8 +2,8 @@
 
 <br />
 <p align="center">
-  <a href="https://github.com/quorumcontrol/dgit/raw/master/dgit-black.png">
-    <img src="dgit-black.png" alt="Logo" width="150" height="125">
+  <a href="https://github.com/quorumcontrol/dgit">
+    <img src="https://github.com/quorumcontrol/dgit/raw/master/dgit-black.png" alt="Logo" width="150" height="125">
   </a>
 
   <h3 align="center">dgit</h3>
