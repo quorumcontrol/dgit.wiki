@@ -14,4 +14,4 @@ mv dgit $SOMEWHERE_IN_YOUR_PATH
 mv git-remote-dgit $SOMEWHERE_IN_YOUR_PATH
 ```
 
-If you have any problems please hop into our gitter channel and ask for assistance.  We will be glad to help.
+If you have any problems please [hop into our developer chat](https://gitter.im/quorumcontrol-dgit/community) and ask for assistance.  We will be glad to help.
