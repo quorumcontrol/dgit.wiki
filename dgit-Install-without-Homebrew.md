@@ -1,3 +1,4 @@
+If you do not have homebrew installed you can easily set dgit up manually with three easy steps.
 
 1. Download the OS appropriate version for your version of macOS or linux from the [release page](https://github.com/quorumcontrol/dgit/releases).
 
