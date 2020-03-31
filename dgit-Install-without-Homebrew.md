@@ -14,3 +14,13 @@ mv dgit $SOMEWHERE_IN_YOUR_PATH
 mv git-remote-dgit $SOMEWHERE_IN_YOUR_PATH
 ```
 
+That is it.  dgit is installed and ready.
+
+From any repo you want to push to your decentralized remote you can:
+```
+dgit init
+```
+
+(Return to the README](https://github.com/quorumcontrol/dgit#usage) to continue.
+
+
