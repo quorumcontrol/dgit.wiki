@@ -5,9 +5,12 @@ https://github.com/quorumcontrol/dgit/releases
 
 
 2. Extract the two files from the archive you downloaded, adjusting the command as appropriate.
+```
 tar -xf dgit-macOS-x86_64.tar.gz
+```
 
 3. Move the two binaries to somewhere in your $PATH like /usr/local/bin.
+```
 mv dgit $SOMEWHERE_IN_YOUR_PATH
 mv git-remote-dgit $SOMEWHERE_IN_YOUR_PATH
-
+```
