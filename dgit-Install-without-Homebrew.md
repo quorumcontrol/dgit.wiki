@@ -1,7 +1,6 @@
 
-1. Download the OS appropriate version for your version of macOS or linux.
-
-https://github.com/quorumcontrol/dgit/releases
+1. Download the OS appropriate version for your version of macOS or linux from the [release page].
+(https://github.com/quorumcontrol/dgit/releases)
 
 
 2. Extract the two files from the archive you downloaded, adjusting the command as appropriate.
