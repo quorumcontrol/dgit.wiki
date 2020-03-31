@@ -21,6 +21,6 @@ From any repo you want to push to your decentralized remote you can:
 dgit init
 ```
 
-(Return to the README](https://github.com/quorumcontrol/dgit#usage) to continue.
+[Return to the README](https://github.com/quorumcontrol/dgit#usage) to continue.
 
 
