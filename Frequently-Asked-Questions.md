@@ -7,5 +7,3 @@
     * A: This question has many answers for many different people. For some, decentralization is a goal in and of itself. A sort of return to first principles that made the Internet compelling in the first place. For others, it has to do with more pragmatic concerns like not interrupting their workflows when one company's systems go down. Others have concerns about how much trust they put in one company to treat them and their data fairly through changes in ownership, business model, etc. We think these, among others, are all good reasons to prefer dgit.
 * Q: **Can dgit replace GitHub?**
     * A: Not for everything yet, but we're working on it! The longer answer is that in the short term we're positioning dgit to complement GitHub and provide a decentralized on-ramp for those who are motivated to decrease their centralization and reliance on GitHub. In the medium to long term we we want to leverage the built-in advantages of decentralization to build a tool that is a compelling alternative even for those who don't have a strong opinion on decentralization one way or the other.
-dgit FAQ
-.md
